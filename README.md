@@ -34,6 +34,8 @@ seaborn
 scikit-learn
 
 
+
+
 2.Face mask detection system:This project detects whether a person is wearing a face mask or not using image data.
 It uses Computer Vision and Machine Learning techniques to classify images into:
 Mask
@@ -76,6 +78,9 @@ tensorflow
 keras
 
 
+
+
+
 3.Predicting student pass or fail:This project predicts whether a student will Pass or Fail based on academic and personal factors such as study hours, attendance, internal marks, and previous scores.
 It uses Machine Learning classification algorithms to make predictions.
 
@@ -106,6 +111,9 @@ pandas
 matplotlib
 seaborn
 scikit-learn
+
+
+
 
 
 4.mobile phone prediction:This project predicts the price range of a mobile phone based on its specifications such as RAM, internal storage, battery power, camera quality, and screen size.
@@ -143,6 +151,9 @@ scikit-learn
 
 
 
+
+
+
 5.predicting crop water requirement:This project predicts the water requirement of crops based on environmental and soil factors such as temperature, rainfall, humidity, soil moisture, and crop type.
 The system helps farmers use water efficiently and supports smart irrigation systems.
 
@@ -174,6 +185,10 @@ pandas
 matplotlib
 seaborn
 scikit-learn
+
+
+
+
 
 
 6.prediction of project cost estimation:This project predicts the estimated cost of a project based on factors such as project duration, team size, material cost, labor cost, and project complexity.
@@ -208,6 +223,10 @@ pandas
 matplotlib
 seaborn
 scikit-learn
+
+
+
+
 
 
 7.image based plant disease classification:This project detects and classifies plant leaf diseases from images using Computer Vision and Machine Learning techniques.
@@ -249,6 +268,10 @@ scikit-learn
 
 
 
+
+
+
+
 8.predicting fuel consumption:This project predicts the fuel consumption of a vehicle based on features such as engine size, vehicle weight, mileage, horsepower, and speed.
 It helps in vehicle efficiency analysis, cost estimation, and eco-friendly driving decisions.
 
@@ -283,6 +306,10 @@ scikit-learn
 
 
 
+
+
+
+
 9.number detection:This project detects and classifies handwritten numbers (0–9) from images using Machine Learning and Computer Vision techniques.
 It is commonly used in digit recognition systems, postal code reading, bank cheque processing, and form automation.
 
@@ -311,6 +338,10 @@ matplotlib
 tensorflow
 keras
 scikit-learn
+
+
+
+
 
 
 
@@ -347,6 +378,11 @@ matplotlib
 tensorflow
 keras
 scikit-learn
+
+
+
+
+
 
 
 
